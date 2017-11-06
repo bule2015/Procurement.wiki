@@ -23,11 +23,3 @@ Firefox
 ## IE11
 
 IE11
-
-## README
-
-README
-
-## 使い方
-
-使い方
