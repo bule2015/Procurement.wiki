@@ -1,13 +1,13 @@
 # How to get the SessionID?
-### ・OPEN
+### 1. OPEN
 　　Official site : <https://www.pathofexile.com/>
-### ・LOG IN
+### 2. LOG IN
 　　Log in with your account.
-### ・GET THE SESSIONID
+### 3. GET THE SESSIONID
 　　[Chrome](#chrome)
 　　[Firefox](#firefox)
 　　[IE11](#ie11)
-### ・INPUT
+### 4. INPUT
 　　Enter the SessionID to the procurement.
 
 ***
@@ -21,8 +21,16 @@
 
 ## Firefox
 
-Firefox
+1. Press the F12 key.
+2. Select the "storage".
+3. Expand the "Cookies", select the `https://www.pathofexile.com`.
+4. Copy the value of the "POESESSID".
 
 ## IE11
 
-IE11
+1. Press the F12 key.
+2. Select the "network".
+3. Enables the capture of network traffic.
+4. Reloads the page.
+5. Select [Details]-[Cookie].
+6. Copy the value of the "POESESSID".
