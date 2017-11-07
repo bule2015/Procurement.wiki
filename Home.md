@@ -34,3 +34,14 @@
 4. Reloads the page.
 5. Select [Details]-[Cookie].
 6. Copy the value of the "POESESSID".
+
+***
+
+# FAQ
+
+### ・What is the SessionID?
+　　It is temporary ID which can access only the information on the range which the user permitted.   
+　　Use becomes impossible by logout or the end of a browser. 
+
+### ・Can I log in by account of STEAM?
+　　Yes, Please login from the "Sign in through STEAM".
