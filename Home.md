@@ -32,7 +32,7 @@
 2. Select the "network".
 3. Enables the capture of network traffic.
 4. Reloads the page.
-5. Select [Details]-[Cookie].
+5. Select [DETAILS]-[Cookies].
 6. Copy the value of the "POESESSID".
 
 ***
