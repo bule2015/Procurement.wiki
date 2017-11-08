@@ -44,5 +44,5 @@
 　　the user permitted.   
 　　Use becomes impossible by logout or the end of a browser. 
 
-### ・Can STEAM account also acquire SessionID? 
+### ・Can Steam account also acquire SessionID? 
 　　Yes, When logging in by a official site, SessionID can be acquired.
