@@ -8,7 +8,7 @@
 　　[Firefox](#firefox)
 　　[IE11](#ie11)
 ### 4. INPUT
-　　Enter the SessionID to the procurement.
+　　Enter the SessionID to the Procurement.
 
 ***
 
