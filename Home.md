@@ -22,7 +22,7 @@
 ## Firefox
 
 1. Press the F12 key.
-2. Select the "storage".
+2. Select the "Storage".
 3. Expand the "Cookies", select the `https://www.pathofexile.com`.
 4. Copy the value of the "POESESSID".
 
