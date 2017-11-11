@@ -29,7 +29,7 @@
 ## IE11
 
 1. Press the F12 key.
-2. Select the "network".
+2. Select the "Network".
 3. Enables the capture of network traffic.
 4. Reloads the page.
 5. Select [DETAILS]-[Cookies].
